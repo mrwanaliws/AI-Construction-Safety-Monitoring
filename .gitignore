@@ -4,10 +4,19 @@ __pycache__/
 venv/
 .env
 .streamlit/secrets.toml
-weights/
+
+# Model weights: keep the required PPE model
+weights/*
+!weights/best.pt
+
 datasets/
 data/
+uploads/
+outputs/
+events/*.csv
+
 *.mp4
 *.avi
 *.mov
 .DS_Store
+yolov8m.pt
